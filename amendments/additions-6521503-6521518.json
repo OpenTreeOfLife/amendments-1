@@ -1,0 +1,286 @@
+{
+"curator": {
+"email": "ejmctavish@ucmerced.edu",
+"login": "snacktavish",
+"name": "Emily Jane McTavish"
+},
+"date_created": "2026-12-10T18:57:21.110Z",
+"id": "additions-6521503-6521518",
+"new_ottids_required": 16,
+"study_id": "ot_2770",
+"taxa": [
+{
+"adjusted_label": "Camptostoma pusillum",
+"comment": "",
+"name": "Camptostoma pusillum",
+"name_derivation": "No change to original label",
+"original_label": "Camptostoma pusillum",
+"ott_id": 6521503,
+"parent": 664790,
+"rank": "species",
+"sources": [
+{
+"source": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2026/",
+"source_type": "Link to online taxonomy"
+}
+],
+"tag": "otu11186"
+},
+{
+"adjusted_label": "Camptostoma napaeum",
+"comment": "",
+"name": "Camptostoma napaeum",
+"name_derivation": "No change to original label",
+"original_label": "Camptostoma napaeum",
+"ott_id": 6521504,
+"parent": 664790,
+"rank": "species",
+"sources": [
+{
+"source": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2026/",
+"source_type": "Link to online taxonomy"
+}
+],
+"tag": "otu11187"
+},
+{
+"adjusted_label": "Camptostoma sclateri",
+"comment": "",
+"name": "Camptostoma sclateri",
+"name_derivation": "No change to original label",
+"original_label": "Camptostoma sclateri",
+"ott_id": 6521505,
+"parent": 664790,
+"rank": "species",
+"sources": [
+{
+"source": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2026/",
+"source_type": "Link to online taxonomy"
+}
+],
+"tag": "otu11188"
+},
+{
+"adjusted_label": "Mitrephanes aurantiiventris",
+"comment": "",
+"name": "Mitrephanes aurantiiventris",
+"name_derivation": "No change to original label",
+"original_label": "Mitrephanes aurantiiventris",
+"ott_id": 6521506,
+"parent": 1044513,
+"rank": "species",
+"sources": [
+{
+"source": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2026/",
+"source_type": "Link to online taxonomy"
+}
+],
+"tag": "otu11189"
+},
+{
+"adjusted_label": "Ptilorrhoa nigricrissus",
+"comment": "",
+"name": "Ptilorrhoa nigricrissus",
+"name_derivation": "No change to original label",
+"original_label": "Ptilorrhoa nigricrissus",
+"ott_id": 6521507,
+"parent": 843510,
+"rank": "species",
+"sources": [
+{
+"source": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2026/",
+"source_type": "Link to online taxonomy"
+}
+],
+"tag": "otu11192"
+},
+{
+"adjusted_label": "Ptilorrhoa urrissia",
+"comment": "",
+"name": "Ptilorrhoa urrissia",
+"name_derivation": "No change to original label",
+"original_label": "Ptilorrhoa urrissia",
+"ott_id": 6521508,
+"parent": 843510,
+"rank": "species",
+"sources": [
+{
+"source": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2026/",
+"source_type": "Link to online taxonomy"
+}
+],
+"tag": "otu11193"
+},
+{
+"adjusted_label": "Hylophilus moxensis",
+"comment": "",
+"name": "Hylophilus moxensis",
+"name_derivation": "No change to original label",
+"original_label": "Hylophilus moxensis",
+"ott_id": 6521509,
+"parent": 669573,
+"rank": "species",
+"sources": [
+{
+"source": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2026/",
+"source_type": "Link to online taxonomy"
+}
+],
+"tag": "otu11194"
+},
+{
+"adjusted_label": "Rhipidura laguceria",
+"comment": "",
+"name": "Rhipidura laguceria",
+"name_derivation": "No change to original label",
+"original_label": "Rhipidura laguceria",
+"ott_id": 6521510,
+"parent": 21006,
+"rank": "species",
+"sources": [
+{
+"source": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2026/",
+"source_type": "Link to online taxonomy"
+}
+],
+"tag": "otu11195"
+},
+{
+"adjusted_label": "Psalidoprocne centralis",
+"comment": "",
+"name": "Psalidoprocne centralis",
+"name_derivation": "No change to original label",
+"original_label": "Psalidoprocne centralis",
+"ott_id": 6521511,
+"parent": 302793,
+"rank": "species",
+"sources": [
+{
+"source": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2026/",
+"source_type": "Link to online taxonomy"
+}
+],
+"tag": "otu11197"
+},
+{
+"adjusted_label": "Hypsipetes flavicaudus",
+"comment": "",
+"name": "Hypsipetes flavicaudus",
+"name_derivation": "No change to original label",
+"original_label": "Hypsipetes flavicaudus",
+"ott_id": 6521512,
+"parent": 131999,
+"rank": "species",
+"sources": [
+{
+"source": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2026/",
+"source_type": "Link to online taxonomy"
+}
+],
+"tag": "otu11198"
+},
+{
+"adjusted_label": "Pycnonotus porphyreus",
+"comment": "",
+"name": "Pycnonotus porphyreus",
+"name_derivation": "No change to original label",
+"original_label": "Pycnonotus porphyreus",
+"ott_id": 6521513,
+"parent": 92678,
+"rank": "species",
+"sources": [
+{
+"source": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2026/",
+"source_type": "Link to online taxonomy"
+}
+],
+"tag": "otu11199"
+},
+{
+"adjusted_label": "Mixornis woodi",
+"comment": "",
+"name": "Mixornis woodi",
+"name_derivation": "No change to original label",
+"original_label": "Mixornis woodi",
+"ott_id": 6521514,
+"parent": 4947690,
+"rank": "species",
+"sources": [
+{
+"source": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2026/",
+"source_type": "Link to online taxonomy"
+}
+],
+"tag": "otu11200"
+},
+{
+"adjusted_label": "Cistothorus paludicola",
+"comment": "",
+"name": "Cistothorus paludicola",
+"name_derivation": "No change to original label",
+"original_label": "Cistothorus paludicola",
+"ott_id": 6521515,
+"parent": 932505,
+"rank": "species",
+"sources": [
+{
+"source": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2026/",
+"source_type": "Link to online taxonomy"
+}
+],
+"tag": "otu11201"
+},
+{
+"adjusted_label": "Myophonus flavirostris",
+"comment": "",
+"name": "Myophonus flavirostris",
+"name_derivation": "No change to original label",
+"original_label": "Myophonus flavirostris",
+"ott_id": 6521516,
+"parent": 102473,
+"rank": "species",
+"sources": [
+{
+"source": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2026/",
+"source_type": "Link to online taxonomy"
+}
+],
+"tag": "otu11205"
+},
+{
+"adjusted_label": "Enicurus frontalis",
+"comment": "",
+"name": "Enicurus frontalis",
+"name_derivation": "No change to original label",
+"original_label": "Enicurus frontalis",
+"ott_id": 6521517,
+"parent": 53643,
+"rank": "species",
+"sources": [
+{
+"source": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2026/",
+"source_type": "Link to online taxonomy"
+}
+],
+"tag": "otu11207"
+},
+{
+"adjusted_label": "Diglossa melanopis",
+"comment": "",
+"name": "Diglossa melanopis",
+"name_derivation": "No change to original label",
+"original_label": "Diglossa melanopis",
+"ott_id": 6521518,
+"parent": 665185,
+"rank": "species",
+"sources": [
+{
+"source": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2026/",
+"source_type": "Link to online taxonomy"
+}
+],
+"tag": "otu11209"
+}
+],
+"user_agent": "opentree-curation-webapp"
+}
