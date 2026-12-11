@@ -1,0 +1,31 @@
+{
+"curator": {
+"email": "ejmctavish@ucmerced.edu",
+"login": "snacktavish",
+"name": "Emily Jane McTavish"
+},
+"date_created": "2026-12-11T18:42:15.817Z",
+"id": "additions-6521519-6521519",
+"new_ottids_required": 1,
+"study_id": "ot_2770",
+"taxa": [
+{
+"adjusted_label": "Myzomela babarensis",
+"comment": "Actual parent should be https://tree.opentreeoflife.org/taxonomy/browse?id=598352",
+"name": "Myzomela babarensis",
+"name_derivation": "No change to original label",
+"original_label": "Myzomela babarensis",
+"ott_id": 6521519,
+"parent": 1092345,
+"rank": "species",
+"sources": [
+{
+"source": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2026/",
+"source_type": "Link to online taxonomy"
+}
+],
+"tag": "otu11191"
+}
+],
+"user_agent": "opentree-curation-webapp"
+}
