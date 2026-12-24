@@ -1,0 +1,31 @@
+{
+"curator": {
+"email": "ANONYMOUS",
+"login": "tif-calin",
+"name": "Culi T"
+},
+"date_created": "2026-12-24T21:28:45.847Z",
+"id": "additions-6521520-6521520",
+"new_ottids_required": 1,
+"study_id": "ot_3408",
+"taxa": [
+{
+"adjusted_label": "Baorangia duplicatopora",
+"comment": "",
+"name": "Baorangia duplicatopora",
+"name_derivation": "Removing extraneous characters",
+"original_label": "Baorangia duplicatopora FHMU5878",
+"ott_id": 6521520,
+"parent": 5686040,
+"rank": "species",
+"sources": [
+{
+"source": "http://dx.doi.org/10.11646/phytotaxa.508.1.4",
+"source_type": "Link (DOI) to publication"
+}
+],
+"tag": "otu11"
+}
+],
+"user_agent": "opentree-curation-webapp"
+}
