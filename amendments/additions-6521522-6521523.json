@@ -1,0 +1,48 @@
+{
+"curator": {
+"email": "ANONYMOUS",
+"login": "tif-calin",
+"name": "Culi T"
+},
+"date_created": "2026-12-24T21:54:52.438Z",
+"id": "additions-6521522-6521523",
+"new_ottids_required": 2,
+"study_id": "ot_3408",
+"taxa": [
+{
+"adjusted_label": "Xerocomellus inflatus",
+"comment": "",
+"name": "Xerocomellus inflatus",
+"name_derivation": "Removing extraneous characters",
+"original_label": "Xerocomellus inflatus W3272",
+"ott_id": 6521522,
+"parent": 4106317,
+"rank": "species",
+"sources": [
+{
+"source": "http://dx.doi.org/10.5943/mycosphere/15/1/7",
+"source_type": "Link (DOI) to publication"
+}
+],
+"tag": "otu42"
+},
+{
+"adjusted_label": "Xerocomellus tenuis",
+"comment": "",
+"name": "Xerocomellus tenuis",
+"name_derivation": "Removing extraneous characters",
+"original_label": "Xerocomellus tenuis Xue100",
+"ott_id": 6521523,
+"parent": 4106317,
+"rank": "species",
+"sources": [
+{
+"source": "http://dx.doi.org/10.3390/jof10050348",
+"source_type": "Link (DOI) to publication"
+}
+],
+"tag": "otu43"
+}
+],
+"user_agent": "opentree-curation-webapp"
+}
