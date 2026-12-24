@@ -1,0 +1,48 @@
+{
+"curator": {
+"email": "ANONYMOUS",
+"login": "tif-calin",
+"name": "Culi T"
+},
+"date_created": "2026-12-24T21:57:09.346Z",
+"id": "additions-6521524-6521525",
+"new_ottids_required": 2,
+"study_id": "ot_3408",
+"taxa": [
+{
+"adjusted_label": "Butyriboletus sinoregius",
+"comment": "",
+"name": "Butyriboletus sinoregius",
+"name_derivation": "Removing extraneous characters",
+"original_label": "Butyriboletus sinoregius BJTCFM755",
+"ott_id": 6521524,
+"parent": 5686034,
+"rank": "species",
+"sources": [
+{
+"source": "http://dx.doi.org/10.5555/20220215338",
+"source_type": "Link (DOI) to publication"
+}
+],
+"tag": "otu36"
+},
+{
+"adjusted_label": "Butyriboletus brunneoides",
+"comment": "",
+"name": "Butyriboletus brunneoides",
+"name_derivation": "Removing extraneous characters",
+"original_label": "Butyriboletus brunneoides BJTCFM1816",
+"ott_id": 6521525,
+"parent": 5686034,
+"rank": "species",
+"sources": [
+{
+"source": "http://dx.doi.org/10.5555/20220215338",
+"source_type": "Link (DOI) to publication"
+}
+],
+"tag": "otu38"
+}
+],
+"user_agent": "opentree-curation-webapp"
+}
