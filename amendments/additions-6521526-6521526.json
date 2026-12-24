@@ -1,0 +1,31 @@
+{
+"curator": {
+"email": "ANONYMOUS",
+"login": "tif-calin",
+"name": "Culi T"
+},
+"date_created": "2026-12-24T21:58:30.908Z",
+"id": "additions-6521526-6521526",
+"new_ottids_required": 1,
+"study_id": "ot_3408",
+"taxa": [
+{
+"adjusted_label": "Caloboletus griseoflavus",
+"comment": "",
+"name": "Caloboletus griseoflavus",
+"name_derivation": "Removing extraneous characters",
+"original_label": "Caloboletus griseoflavus BJTCFM2438",
+"ott_id": 6521526,
+"parent": 5686026,
+"rank": "species",
+"sources": [
+{
+"source": "http://dx.doi.org/10.5943/mycosphere/14/1/24",
+"source_type": "Link (DOI) to publication"
+}
+],
+"tag": "otu29"
+}
+],
+"user_agent": "opentree-curation-webapp"
+}
