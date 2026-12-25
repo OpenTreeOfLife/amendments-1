@@ -1,0 +1,48 @@
+{
+"curator": {
+"email": "ANONYMOUS",
+"login": "tif-calin",
+"name": "Culi T"
+},
+"date_created": "2026-12-25T09:06:40.228Z",
+"id": "additions-6521533-6521534",
+"new_ottids_required": 2,
+"study_id": "ot_3408",
+"taxa": [
+{
+"adjusted_label": "Suillellus yunnanensis",
+"comment": "",
+"name": "Suillellus yunnanensis",
+"name_derivation": "Removing extraneous characters",
+"original_label": "Suillellus yunnanensis HKAS126548",
+"ott_id": 6521533,
+"parent": 685640,
+"rank": "species",
+"sources": [
+{
+"source": "http://dx.doi.org/10.5943/mycosphere/14/1/9",
+"source_type": "Link (DOI) to publication"
+}
+],
+"tag": "otu23"
+},
+{
+"adjusted_label": "Suillellus olivaceus",
+"comment": "",
+"name": "Suillellus olivaceus",
+"name_derivation": "Removing extraneous characters",
+"original_label": "Suillellus olivaceus BJTCFM1755",
+"ott_id": 6521534,
+"parent": 685640,
+"rank": "species",
+"sources": [
+{
+"source": "http://dx.doi.org/10.5943/mycosphere/14/1/24",
+"source_type": "Link (DOI) to publication"
+}
+],
+"tag": "otu24"
+}
+],
+"user_agent": "opentree-curation-webapp"
+}
