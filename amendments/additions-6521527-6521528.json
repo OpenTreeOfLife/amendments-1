@@ -1,0 +1,48 @@
+{
+"curator": {
+"email": "ANONYMOUS",
+"login": "tif-calin",
+"name": "Culi T"
+},
+"date_created": "2026-12-25T06:56:55.009Z",
+"id": "additions-6521527-6521528",
+"new_ottids_required": 2,
+"study_id": "ot_3408",
+"taxa": [
+{
+"adjusted_label": "Rubroboletus serpentiformis",
+"comment": "",
+"name": "Rubroboletus serpentiformis",
+"name_derivation": "Removing extraneous characters",
+"original_label": "Rubroboletus serpentiformis HKAS126557",
+"ott_id": 6521527,
+"parent": 5678881,
+"rank": "species",
+"sources": [
+{
+"source": "http://dx.doi.org/10.5943/mycosphere/14/1/9",
+"source_type": "Link (DOI) to publication"
+}
+],
+"tag": "otu26"
+},
+{
+"adjusted_label": "Neoboletus brunneorubrocarpus",
+"comment": "",
+"name": "Neoboletus brunneorubrocarpus",
+"name_derivation": "Removing extraneous characters",
+"original_label": "Neoboletus brunneorubrocarpus HKAS76660",
+"ott_id": 6521528,
+"parent": 5686038,
+"rank": "species",
+"sources": [
+{
+"source": "http://dx.doi.org/10.5943/mycosphere/14/1/9",
+"source_type": "Link (DOI) to publication"
+}
+],
+"tag": "otu33"
+}
+],
+"user_agent": "opentree-curation-webapp"
+}
